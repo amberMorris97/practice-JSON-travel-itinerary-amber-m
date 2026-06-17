@@ -21,7 +21,12 @@
                     "title": "Beach Activities",
                     "time": "1:00 PM"
                 }
-            ]
+            ],
+             "transportation": {
+                "mode": "plane",
+                "cost": 1000
+            }
+           
         },
         {
             "location": "Bahamas",
@@ -36,7 +41,11 @@
                     "title": "Water Park",
                     "time": "12:00 PM"
                 }
-            ]
+            ],
+            "transportation": {
+                "mode": "train",
+                "cost": 200
+            }
         }
     ]
 }
